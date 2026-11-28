@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Levente Szabó EV | Barbershop</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+  <!-- Scissors animation overlay -->
+  <div class="scissors-track">
+    <svg class="scissors" id="scissors" viewBox="0 0 100 60" xmlns="http://www.w3.org/2000/svg">
+      <g class="blades">
+        <path class="blade left" d="M20 30 L45 15 L50 30 L45 45 Z" fill="#c9a227"/>
+        <path class="blade right" d="M80 30 L55 15 L50 30 L55 45 Z" fill="#c9a227"/>
+      </g>
+      <circle cx="50" cy="30" r="4" fill="#1a1a1a"/>
+      <path d="M15 30 L5 25 M15 30 L5 35" stroke="#c9a227" stroke-width="2"/>
+      <path d="M85 30 L95 25 M85 30 L95 35" stroke="#c9a227" stroke-width="2"/>
+    </svg>
+    <div class="dashed-line"></div>
+  </div>
+
+  <header class="header">
+    <nav class="nav">
+      <a href="#" class="logo">LEVI'S CUT</a>
+      <ul class="nav-links">
+        <li><a href="#hero">Kezdőlap</a></li>
+        <li><a href="#about">Rólunk</a></li>
+        <li><a href="#services">Szolgáltatások</a></li>
+        <li><a href="#gallery">Galéria</a></li>
+        <li><a href="#booking">Foglalás</a></li>
+        <li><a href="#contact">Kapcsolat</a></li>
+      </ul>
+      <button class="menu-toggle" aria-label="Menü">☰</button>
+    </nav>
+  </header>
+
+  <main>
+    <section id="hero" class="hero">
+      <div class="hero-content">
+        <h1>Prémium Férfi Fodrászat</h1>
+        <p>Klasszikus és modern stílusok, precíz munka, egyedi élmény.</p>
+        <a href="#booking" class="btn btn-primary">Időpont foglalás</a>
+      </div>
+    </section>
+
+    <section id="about" class="about">
+      <div class="container">
+        <h2>Rólunk</h2>
+        <p>Levente Szabó EV – a barbershop, ahol a hagyomány és a modern férfiápolás találkozik. Több éves tapasztalattal, figyelmes kiszolgálással és minőségi eszközökkel várjuk a vendégeket.</p>
+        <div class="features">
+          <div class="feature">
+            <h3>Precíz munka</h3>
+            <p>Minden vágás és borotválás a legmagasabb színvonalon.</p>
+          </div>
+          <div class="feature">
+            <h3>Hangulatos környezet</h3>
+            <p>Nyugodt, férfias atmoszféra, ahol kényelmesen érezheted magad.</p>
+          </div>
+          <div class="feature">
+            <h3>Minőségi termékek</h3>
+            <p>Csak a legjobb márkákat használjuk.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="services" class="services">
+      <div class="container">
+        <h2>Szolgáltatások</h2>
+        <div class="service-grid">
+          <div class="service-card">
+            <h3>Hajvágás</h3>
+            <p>Klasszikus vagy fade hajvágás.</p>
+            <span class="price">6 500 Ft</span>
+            <button class="btn btn-secondary book-btn" data-service="Hajvágás">Foglalás</button>
+          </div>
+          <div class="service-card">
+            <h3>Haj + Szakáll</h3>
+            <p>Komplett ápolás.</p>
+            <span class="price">9 500 Ft</span>
+            <button class="btn btn-secondary book-btn" data-service="Haj + Szakáll">Foglalás</button>
+          </div>
+          <div class="service-card">
+            <h3>Borotválás</h3>
+            <p>Hagyományos borotválás.</p>
+            <span class="price">4 500 Ft</span>
+            <button class="btn btn-secondary book-btn" data-service="Borotválás">Foglalás</button>
+          </div>
+          <div class="service-card">
+            <h3>Gyerek hajvágás</h3>
+            <p>Barátságos, gyors vágás.</p>
+            <span class="price">4 000 Ft</span>
+            <button class="btn btn-secondary book-btn" data-service="Gyerek hajvágás">Foglalás</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="gallery" class="gallery">
+      <div class="container">
+        <h2>Galéria</h2>
+        <div class="gallery-grid">
+          <div class="gallery-item" data-src="https://images.unsplash.com/photo-1503951914875-452162b0f3f1?w=800"><img src="https://images.unsplash.com/photo-1503951914875-452162b0f3f1?w=400" alt="Hajvágás"></div>
+          <div class="gallery-item" data-src="https://images.unsplash.com/photo-1585747860715-2ba37e788b70?w=800"><img src="https://images.unsplash.com/photo-1585747860715-2ba37e788b70?w=400" alt="Barbershop"></div>
+          <div class="gallery-item" data-src="https://images.unsplash.com/photo-1621605815971-fbc98d665033?w=800"><img src="https://images.unsplash.com/photo-1621605815971-fbc98d665033?w=400" alt="Szakáll"></div>
+          <div class="gallery-item" data-src="https://images.unsplash.com/photo-1599351431202-1e0f0137899a?w=800"><img src="https://images.unsplash.com/photo-1599351431202-1e0f0137899a?w=400" alt="Fade"></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="booking" class="booking">
+      <div class="container">
+        <h2>Időpont foglalás</h2>
+        <form id="booking-form" class="booking-form">
+          <input type="text" name="name" placeholder="Név" required>
+          <input type="email" name="email" placeholder="Email" required>
+          <input type="tel" name="phone" placeholder="Telefon" required>
+          <select name="service" id="service-select" required>
+            <option value="">Válassz szolgáltatást</option>
+            <option value="Hajvágás">Hajvágás - 6 500 Ft</option>
+            <option value="Haj + Szakáll">Haj + Szakáll - 9 500 Ft</option>
+            <option value="Borotválás">Borotválás - 4 500 Ft</option>
+            <option value="Gyerek hajvágás">Gyerek hajvágás - 4 000 Ft</option>
+          </select>
+          <input type="date" name="date" required>
+          <input type="time" name="time" required>
+          <textarea name="notes" placeholder="Megjegyzés (opcionális)"></textarea>
+          <button type="submit" class="btn btn-primary">Foglalás elküldése</button>
+        </form>
+        <div id="form-message" class="form-message"></div>
+      </div>
+    </section>
+
+    <section id="contact" class="contact">
+      <div class="container">
+        <h2>Kapcsolat</h2>
+        <div class="contact-info">
+          <p><strong>Cím:</strong> Budapest (példa cím)</p>
+          <p><strong>Telefon:</strong> +36 30 123 4567</p>
+          <p><strong>Email:</strong> info@leventeszaboev.hu</p>
+          <p><strong>Nyitvatartás:</strong> H-P 9:00-19:00, Sz 9:00-15:00</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p>&copy; 2026 Levente Szabó EV. Minden jog fenntartva. | Demó oldal</p>
+    </div>
+  </footer>
+
+  <!-- Gallery modal -->
+  <div id="modal" class="modal">
+    <span class="close">&times;</span>
+    <img class="modal-content" id="modal-img">
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
